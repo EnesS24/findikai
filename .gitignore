@@ -1,0 +1,25 @@
+# Node
+node_modules/
+frontend/dist/
+frontend/dev-dist/
+frontend/.env.local
+frontend/.env
+
+# Python
+backend/venv/
+backend/__pycache__/
+*.py[cod]
+*$py.class
+backend/.env
+
+# Database
+*.db
+*.sqlite3
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/

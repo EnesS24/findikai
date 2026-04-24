@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">FındıkAI</string>
+    <string name="title_activity_main">FındıkAI</string>
+    <string name="package_name">com.findikai.app</string>
+    <string name="custom_url_scheme">com.findikai.app</string>
+</resources>
